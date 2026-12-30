@@ -1,0 +1,22 @@
+/*
+  Tevorix Labs — brand typography (single source of truth)
+
+  Sans (UI / body):   Source Sans 3
+  Display (headings): Source Serif 4
+
+  Import once in each app:
+    @import "tevorix-brand/fonts.css";
+
+  Then map into the app theme:
+    --font-sans: var(--tevorix-font-sans);
+    --font-display: var(--tevorix-font-display);
+*/
+
+@import "@fontsource-variable/source-sans-3";
+@import "@fontsource-variable/source-serif-4";
+
+:root {
+  --tevorix-font-sans: "Source Sans 3 Variable", "Source Sans 3", ui-sans-serif, system-ui,
+    sans-serif;
+  --tevorix-font-display: "Source Serif 4 Variable", "Source Serif 4", ui-serif, Georgia, serif;
+}

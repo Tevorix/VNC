@@ -1,0 +1,113 @@
+/*
+  Tevorix Labs — brand color tokens (Luxury Tech palette)
+
+  Platinum + brass (light) / onyx + gleaming brass (dark).
+  Locked brand palette — do not redefine hex values in product apps.
+
+  Import after fonts.css:
+    @import "tevorix-brand/fonts.css";
+    @import "tevorix-brand/tokens.css";
+
+  Theme switching: set class `dark` on :root/html, or `data-theme="dark"`.
+*/
+
+/* —— Light —— */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --tevorix-color-bg: #f2f1ed;
+  --tevorix-color-surface: #fafaf8;
+  --tevorix-color-surface-elevated: #ffffff;
+  --tevorix-color-border: #e2e0d8;
+  --tevorix-color-border-strong: #cbc8bc;
+  --tevorix-color-accent: #9a7b12;
+  --tevorix-color-accent-hover: #7a620e;
+  --tevorix-color-accent-foreground: #ffffff;
+  --tevorix-color-accent-muted: rgba(154, 123, 18, 0.12);
+  --tevorix-color-copper: #b8860b;
+  --tevorix-color-copper-muted: rgba(184, 134, 11, 0.14);
+  --tevorix-color-secondary: #5c5a52;
+  --tevorix-color-text: #0a0a0a;
+  --tevorix-color-muted: #3a3934;
+  --tevorix-color-success: #166534;
+  --tevorix-color-success-muted: rgba(22, 101, 52, 0.12);
+  --tevorix-color-warning: #b8860b;
+  --tevorix-color-warning-muted: rgba(184, 134, 11, 0.14);
+  --tevorix-color-danger: #991b1b;
+  --tevorix-color-danger-muted: rgba(153, 27, 27, 0.1);
+  --tevorix-shadow-soft: 0 1px 0 rgba(10, 10, 10, 0.04), 0 10px 28px rgba(10, 10, 10, 0.06);
+  --tevorix-shadow-accent: 0 8px 28px rgba(154, 123, 18, 0.28);
+  --tevorix-radius-card: 12px;
+  --tevorix-radius-btn: 12px;
+  --tevorix-grid-line: rgba(154, 123, 18, 0.12);
+}
+
+/* —— Dark —— */
+:root.dark,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --tevorix-color-bg: #0a0a0a;
+  --tevorix-color-surface: #141414;
+  --tevorix-color-surface-elevated: #1f1f1f;
+  --tevorix-color-border: #2a2a2a;
+  --tevorix-color-border-strong: #404040;
+  --tevorix-color-accent: #d4a017;
+  --tevorix-color-accent-hover: #e8b923;
+  --tevorix-color-accent-foreground: #0a0a0a;
+  --tevorix-color-accent-muted: rgba(212, 160, 23, 0.14);
+  --tevorix-color-copper: #f0c14a;
+  --tevorix-color-copper-muted: rgba(240, 193, 74, 0.16);
+  --tevorix-color-secondary: #a3a3a3;
+  --tevorix-color-text: #ffffff;
+  --tevorix-color-muted: #e5e5e5;
+  --tevorix-color-success: #4ade80;
+  --tevorix-color-success-muted: rgba(74, 222, 128, 0.12);
+  --tevorix-color-warning: #f0c14a;
+  --tevorix-color-warning-muted: rgba(240, 193, 74, 0.16);
+  --tevorix-color-danger: #f87171;
+  --tevorix-color-danger-muted: rgba(248, 113, 113, 0.12);
+  --tevorix-shadow-soft: 0 1px 0 rgba(255, 255, 255, 0.05), 0 8px 28px rgba(0, 0, 0, 0.55);
+  --tevorix-shadow-accent: 0 8px 28px rgba(212, 160, 23, 0.28);
+  --tevorix-radius-card: 12px;
+  --tevorix-radius-btn: 12px;
+  --tevorix-grid-line: rgba(42, 42, 42, 0.9);
+}
+
+/* App-facing aliases (map to tevorix tokens — no hex in product CSS) */
+:root,
+[data-theme="light"],
+:root.dark,
+[data-theme="dark"] {
+  --color-bg: var(--tevorix-color-bg);
+  --color-surface: var(--tevorix-color-surface);
+  --color-surface-elevated: var(--tevorix-color-surface-elevated);
+  --color-border: var(--tevorix-color-border);
+  --color-border-strong: var(--tevorix-color-border-strong);
+  --color-accent: var(--tevorix-color-accent);
+  --color-accent-hover: var(--tevorix-color-accent-hover);
+  --color-accent-foreground: var(--tevorix-color-accent-foreground);
+  --color-accent-muted: var(--tevorix-color-accent-muted);
+  --color-copper: var(--tevorix-color-copper);
+  --color-copper-muted: var(--tevorix-color-copper-muted);
+  --color-secondary: var(--tevorix-color-secondary);
+  --color-text: var(--tevorix-color-text);
+  --color-muted: var(--tevorix-color-muted);
+  --color-success: var(--tevorix-color-success);
+  --color-success-muted: var(--tevorix-color-success-muted);
+  --color-warning: var(--tevorix-color-warning);
+  --color-warning-muted: var(--tevorix-color-warning-muted);
+  --color-danger: var(--tevorix-color-danger);
+  --color-danger-muted: var(--tevorix-color-danger-muted);
+  --color-primary: var(--tevorix-color-accent);
+  --color-primary-hover: var(--tevorix-color-accent-hover);
+  --color-primary-muted: var(--tevorix-color-accent-muted);
+  --color-primary-foreground: var(--tevorix-color-accent-foreground);
+  --shadow-soft: var(--tevorix-shadow-soft);
+  --shadow-accent: var(--tevorix-shadow-accent);
+  --radius-card: var(--tevorix-radius-card);
+  --radius-btn: var(--tevorix-radius-btn);
+  --font-sans: var(--tevorix-font-sans);
+  --font-display: var(--tevorix-font-display);
+}
