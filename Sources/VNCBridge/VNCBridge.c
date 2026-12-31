@@ -1,3 +1,11 @@
+//
+// Tevorix VNC
+// Copyright (c) 2026 Tevorix Labs
+// SPDX-License-Identifier: GPL-2.0-or-later
+//
+// See LICENSE for licensing details.
+//
+
 #include "VNCBridge.h"
 #include "WayTLS.h"
 #include <stdio.h>
